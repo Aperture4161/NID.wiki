@@ -1,3 +1,4 @@
+# The Code
 The code four project is a simple detect and fire system. Once the system detects that there is a potential overdose it checks it self before firing the needle.
 ```C++
 #include <SparkFun_Bio_Sensor_Hub_Library.h>
