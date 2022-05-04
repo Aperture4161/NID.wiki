@@ -1,6 +1,7 @@
 # The Code
-![](https://user-images.githubusercontent.com/71725761/166719988-0cf3be36-7b75-44b9-a377-38b3321d3022.jpg =250x250)
-The code four project is a simple detect and fire system. Once the system detects that there is a potential overdose it checks it self before firing the needle.
+![x200](https://user-images.githubusercontent.com/71725761/166719988-0cf3be36-7b75-44b9-a377-38b3321d3022.jpg)
+
+The code for the project is a simple detect and fire system. Once the system detects that there is a potential overdose it checks it self before firing the needle. It accomplishes that by referencing some base numbers we have predetermined as a problem. Once every box is checked it dose its thing and will counite to monitor till the problem is resolved or the device is deactivated.
 ```C++
 #include <SparkFun_Bio_Sensor_Hub_Library.h>
 #include <Wire.h>
